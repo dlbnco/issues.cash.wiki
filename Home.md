@@ -25,6 +25,7 @@ A smart contract holds the bounty funds, which gets released when a solution is 
 
 ## Links
 
+- **Mainnet**: https://issues.cash
+- **Testnet**: https://testnet3.issues.cash
 - **GitHub App**: https://github.com/apps/issues-cash
-- **Website**: https://issues.cash
 - **Source Code**: https://github.com/dlbnco/issues.cash
