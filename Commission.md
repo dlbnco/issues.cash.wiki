@@ -1,5 +1,3 @@
-# Commission
-
 issues.cash may charge a commission on successful bounty completions. This page explains how commissions work.
 
 ## When Commission is Charged

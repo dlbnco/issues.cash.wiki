@@ -1,5 +1,3 @@
-# Smart Contract
-
 issues.cash uses a CashScript smart contract to create trustless escrow for bounties. This page explains how the contract works.
 
 ## Overview

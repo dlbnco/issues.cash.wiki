@@ -1,5 +1,3 @@
-# FAQ
-
 Frequently asked questions about issues.cash.
 
 ## General

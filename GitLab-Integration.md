@@ -1,5 +1,3 @@
-# GitLab Integration
-
 issues.cash works with GitLab via webhooks. This includes both gitlab.com and self-hosted GitLab instances.
 
 ## Setup Overview

@@ -1,5 +1,3 @@
-# GitHub Integration
-
 issues.cash integrates with GitHub via a GitHub App that handles webhooks for issues, comments, and pull requests.
 
 ## Installing the App

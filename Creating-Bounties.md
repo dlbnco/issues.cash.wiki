@@ -1,5 +1,3 @@
-# Creating Bounties
-
 This guide covers everything maintainers need to know about creating and managing bounties.
 
 ## Requirements

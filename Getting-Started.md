@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide will help you create or claim your first bounty on issues.cash.
 
 ## For Maintainers

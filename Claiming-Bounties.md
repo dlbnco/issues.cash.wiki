@@ -1,5 +1,3 @@
-# Claiming Bounties
-
 This guide covers everything contributors need to know about claiming bounties.
 
 ## Finding Bounties

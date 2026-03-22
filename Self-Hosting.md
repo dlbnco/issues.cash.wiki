@@ -1,5 +1,3 @@
-# Self Hosting
-
 This guide explains how to deploy your own instance of issues.cash.
 
 ## Prerequisites
