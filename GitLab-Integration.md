@@ -74,6 +74,8 @@ GitLab credentials are stored on the first webhook:
 
 This allows you to rotate tokens without reconfiguring the webhook.
 
+> **Security note:** Because the first webhook registers credentials automatically, a project slot could theoretically be claimed by a third party before you set up your webhook. This is an inherent trade-off of the TOFU model. If you run into this, see [Webhook signature verification failed](#webhook-signature-verification-failed) below.
+
 ### Events
 
 | GitLab Event | Action |
@@ -134,6 +136,14 @@ The secret part must remain the same for verification.
 - Verify the secret part of your webhook token is correct
 - If this is the first webhook, it will be stored automatically
 - Check that SSL verification is enabled if using HTTPS
+
+**If your secret is correct but webhooks are still failing**, your project slot may have been registered under a different secret before you set up the webhook. This can happen if someone else (or a stale test webhook) triggered registration first.
+
+To reset your project's credentials, open an issue at [github.com/dlbnco/issues.cash/issues](https://github.com/dlbnco/issues.cash/issues) with:
+- Your GitLab project URL (e.g., `https://gitlab.com/myorg/myrepo`)
+- Confirmation that you are a maintainer of the project
+
+The slot will be cleared and you can re-register with your own secret.
 
 ### Bot not posting comments
 
